@@ -26,7 +26,7 @@ Best of all, it has a "smart filter." If there are no late orders that day, the 
 
 ---
 
-### 🔍 How It Looks
+### 🔍 How It Works
 Here is the simple path the data takes:
 
 1. **Schedule:** Wakes up automatically every morning.
