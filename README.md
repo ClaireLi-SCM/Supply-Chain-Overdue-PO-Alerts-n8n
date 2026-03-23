@@ -19,7 +19,7 @@ Best of all, it has a "smart filter." If there are no late orders that day, the 
 ---
 
 ### 🖼️ How It Looks
-![Workflow Preview](Overdue_alerts_n8n_workflow.png)
+![Workflow Preview](Overdue-PO-Alerts-n8n.png)
 *(Note: Add a screenshot of your clean n8n canvas here)*
 
 **What the team gets:** An email with today's date in the subject line, a summary table, an Excel file, and a button to update the main Tableau Dashboard.
