@@ -6,24 +6,22 @@ This is an automated tool built for supply chain and procurement teams. It autom
 
 ### ❓ The Problem
 Manually tracking purchase orders creates two major bottlenecks:<br>
-* **Efficiency Drain:** Teams waste hours every week manually auditing spreadsheets instead of focusing on strategic vendor negotiations.<br>
-* **Alert Fatigue:** Many systems send "all-clear" emails every day even when zero orders are late. This leads to teams ignoring their inboxes and missing actual critical delays.
+* **Efficiency Drain:** Manual audits waste hours that should be spent on strategic vendor negotiations.<br>
+* **Alert Fatigue:** Daily "all-clear" emails lead to ignored inboxes and missed critical delays.
 
 ---
 
 ### ✅ The Solution
-I built an automation that acts like a smart assistant. Every morning, it looks at the master list of orders and finds exactly what is late. Then, it creates a two-part report:<br>
-* **A visual summary table** right in the email body so the team can see the issues immediately without opening files.<br>
+I built a "Smart Assistant" that audits orders daily and only alerts the team when action is needed. It delivers:<br>
+* **A visual summary table** right in the email for immediate status checks.<br>
 * **A physical Excel spreadsheet (.xlsx)** attached to the email so analysts can download the data and work with it.<br>
-* **Quick-action buttons** allowing the team to jump straight to the live Google Sheet or the main Tableau Dashboard.<br>
-* **The Smart Filter:** If there are no late orders that day, the automation simply stops and stays quiet, protecting the team's inbox from spam.
+* **Quick-action buttons** to jump into the master Google Sheet or Tableau Dashboard.<br>
+* If zero orders are late, the system stays quiet to prevent inbox clutter.
 
 ---
 
 ### 🖼️ How It Looks
-![Workflow Preview](Overdue_PO_Alerts_n8n.png)
-
-What the team gets: An email with today's date in the subject line, a formatted summary table, an Excel file attachment, and quick-access buttons.
+![Workflow Preview](Overdue_PO_Alerts_n8n.png.png)
 
 ---
 
@@ -34,7 +32,7 @@ Here is the simple path the data takes:
 2. **Fetch Overdue POs:** Pulls the latest order data directly from the master Google Sheet.
 3. **Check if POs Found:** A "Safety Net" filter. If no orders are late, the workflow halts here.
 4. **Format Data for Report:** Cleans and standardizes raw ERP data into a professional format.
-5. **Dual-Track Processing:** Generate Email Table: Builds the visual summary for the email body.
+5. **Generate Email Table:** Builds the visual summary for the email body.
 6. **Create Excel Attachment & Upload to Cloud Drive:** Generates a full report and stores it securely.
 7. **Generate Secure Link:** Unlocks file permissions and creates a clickable download link.
 8. **Send Warning Alert:** Delivers the final "One-Stop" email to the procurement team.
@@ -42,10 +40,10 @@ Here is the simple path the data takes:
 ---
 
 ### 📈 The Impact
+* **100% Manual Work Eliminated:** Replaces manual audits, saving the team roughly 5+ hours per week.<br>
+* **Zero Missed Delays:** "Smart Filtering" ensures every email received is an actionable risk.<br>
+* **Faster Decision Making:** Stakeholders can move from a summary to a deep-dive report in one click.<br><br>
 ![Workflow Preview](Report_Email_Alerts.png)
-**100% Manual Work Eliminated:** Replaces manual audits, saving the team roughly 5+ hours per week.<br>
-**Zero Missed Delays:** "Smart Filtering" ensures every email received is an actionable risk.<br>
-**Faster Decision Making:** Stakeholders can move from a summary to a deep-dive report in one click.
 
 ---
 
