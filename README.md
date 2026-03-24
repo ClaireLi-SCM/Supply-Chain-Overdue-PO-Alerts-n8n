@@ -21,7 +21,7 @@ I built an automation that acts like a smart assistant. Every morning, it looks 
 ---
 
 ### 🖼️ How It Looks
-![Workflow Preview](Overdue-PO-Alerts-n8n.png)
+![Workflow Preview](Overdue_PO_Alerts_n8n.png)
 
 What the team gets: An email with today's date in the subject line, a formatted summary table, an Excel file attachment, and quick-access buttons.
 
