@@ -21,7 +21,7 @@ I built a "Smart Assistant" that audits orders daily and only alerts the team wh
 ---
 
 ### 🖼️ How It Looks
-![Workflow Preview](Overdue_PO_Alerts_n8n.png.png)
+![Workflow Preview](Overdue-PO-Alerts-n8n.png.png)
 
 ---
 
