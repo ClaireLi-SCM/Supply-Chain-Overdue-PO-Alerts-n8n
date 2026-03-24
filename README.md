@@ -11,7 +11,7 @@ Manually tracking purchase orders creates two major bottlenecks:<br>
 
 ---
 
-### ✅ The Solution
+### 💡 The Solution
 I built a "Smart Assistant" that audits orders daily and only alerts the team when action is needed. It delivers:<br>
 * **A visual summary table** right in the email for immediate status checks.<br>
 * **A physical Excel spreadsheet (.xlsx)** attached to the email so analysts can download the data and work with it.<br>
@@ -39,7 +39,7 @@ Here is the simple path the data takes:
 
 ---
 
-### 📈 The Impact
+### ✅ The Impact
 * **100% Manual Work Eliminated:** Replaces manual audits, saving the team roughly 5+ hours per week.<br>
 * **Zero Missed Delays:** "Smart Filtering" ensures every email received is an actionable risk.<br>
 * **Faster Decision Making:** Stakeholders can move from a summary to a deep-dive report in one click.<br><br>
