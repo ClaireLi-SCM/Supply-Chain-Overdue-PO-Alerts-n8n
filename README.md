@@ -1,6 +1,6 @@
 # 📦 Supply Chain: Overdue PO Alerts
 
-This is an automated tool built for supply chain and procurement teams. It automatically checks for late shipments every day and sends a clear, easy-to-read report directly to the team's email.
+I developed this workflow to eliminate the manual morning audit. It proactively identifies late shipments and delivers a prioritized risk report directly to the procurement team’s inbox.
 
 ---
 
